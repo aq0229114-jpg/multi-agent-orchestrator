@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "dameng_mcp": {
+      "transport": "stdio",
+      "command": "python",
+      "args": ["C:\\Users\\Administrator\\.claude\\mcp-servers\\dameng_mcp.py"]
+    }
+  }
+}
